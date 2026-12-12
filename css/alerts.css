@@ -1,0 +1,21 @@
+/* ============ Warning centre tabs ============ */
+.warn-tabs { display: flex; gap: 10px; flex-wrap: wrap; }
+.warn-tab {
+  display: inline-flex; align-items: center; gap: 9px;
+  padding: 12px 20px; border-radius: 999px;
+  border: 1.5px solid var(--line); background: #fff;
+  font-size: 14.5px; font-weight: 800; color: var(--muted);
+  transition: all 0.22s ease;
+}
+.warn-tab svg { width: 17px; height: 17px; }
+.warn-tab:hover { border-color: var(--green); color: var(--emerald); }
+.warn-tab.active {
+  background: var(--forest); border-color: var(--forest); color: #fff;
+  box-shadow: var(--shadow-md);
+}
+.warn-tab .wt-count {
+  background: var(--amber); color: #fff; border-radius: 999px;
+  font-size: 11.5px; font-weight: 800; min-width: 20px; height: 20px;
+  display: inline-flex; align-items: center; justify-content: center; padding: 0 6px;
+}
+.warn-tab.active .wt-count { background: var(--green); }

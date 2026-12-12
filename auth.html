@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sign In — AGRISENSE AI</title>
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/base.css" />
+  <link rel="stylesheet" href="/css/auth.css" />
+</head>
+<body>
+  <div class="auth-layout">
+    <!-- Visual side -->
+    <div class="auth-visual" role="img" aria-label="Aerial drone view of green farm fields">
+      <a class="brand av-brand" href="index.html">
+        <i data-lucide="sprout"></i>
+        <span class="brand-name">AGRISENSE <em>AI</em></span>
+      </a>
+      <blockquote>Predict Before It Spreads.</blockquote>
+      <p class="av-sub">Intelligent crop monitoring that turns environmental signals into early warnings — before disease or pests become visible damage.</p>
+      <div class="av-points">
+        <span><i data-lucide="check-circle-2"></i> Crop-specific disease and pest risk scoring</span>
+        <span><i data-lucide="check-circle-2"></i> Early warning centre for every field you manage</span>
+        <span><i data-lucide="check-circle-2"></i> Practical, preventive recommendations</span>
+      </div>
+    </div>
+
+    <!-- Form side -->
+    <div class="auth-form-col">
+      <div class="auth-card">
+        <h1 id="authTitle">Welcome back, farmer.</h1>
+        <p class="a-sub" id="authSub">Sign in to view your field intelligence dashboard.</p>
+
+        <!-- Login form -->
+        <form class="auth-form" id="loginForm" novalidate>
+          <div class="field" data-field>
+            <label for="loginEmail">Email address</label>
+            <input type="email" id="loginEmail" placeholder="you@example.com" autocomplete="email" />
+            <span class="error-msg">Please enter your email address.</span>
+          </div>
+          <div class="field" data-field>
+            <label for="loginPassword">Password</label>
+            <input type="password" id="loginPassword" placeholder="Your password" autocomplete="current-password" />
+            <span class="error-msg">Please enter your password.</span>
+          </div>
+          <button class="btn btn-primary" type="submit">Sign In <i data-lucide="arrow-right"></i></button>
+        </form>
+        <div class="demo-cred">
+          <i data-lucide="info" style="width:14px;height:14px;vertical-align:-2px;"></i>
+          This is a <strong>frontend demonstration</strong>. Enter any email and password to open the demo dashboard. Nothing is sent to a server — please do not use a real password.
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+  <script src="/js/shared.js"></script>
+  <script src="/js/auth.js"></script>
+</body>
+</html>

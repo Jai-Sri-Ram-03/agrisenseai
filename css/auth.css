@@ -1,0 +1,74 @@
+/* ============ AGRISENSE AI — Auth (demo, localStorage) ============ */
+
+.auth-layout {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+}
+.auth-visual {
+  position: relative;
+  background: url('https://images.pexels.com/photos/27033028/pexels-photo-27033028.jpeg?auto=compress&cs=tinysrgb&w=1400') center / cover no-repeat;
+  color: #fff;
+  display: flex; flex-direction: column; justify-content: flex-end;
+  padding: clamp(28px, 4vw, 56px);
+  overflow: hidden;
+}
+.auth-visual::before {
+  content: ""; position: absolute; inset: 0;
+  background: linear-gradient(180deg, rgba(16, 43, 32, 0.35) 0%, rgba(16, 43, 32, 0.88) 82%);
+}
+.auth-visual > * { position: relative; }
+.auth-visual .av-brand { position: absolute; top: 28px; left: clamp(28px, 4vw, 56px); }
+.auth-visual blockquote {
+  font-family: var(--font-display); font-size: clamp(24px, 2.6vw, 34px);
+  line-height: 1.25; margin: 0 0 14px; max-width: 480px; color: #fff;
+}
+.auth-visual .av-sub { color: rgba(255, 255, 255, 0.75); font-size: 15px; max-width: 440px; line-height: 1.6; margin-bottom: 26px; }
+.auth-visual .av-points { display: flex; flex-direction: column; gap: 12px; }
+.auth-visual .av-points span {
+  display: flex; align-items: center; gap: 11px;
+  font-size: 14.5px; font-weight: 600; color: rgba(255, 255, 255, 0.9);
+}
+.auth-visual .av-points svg { width: 17px; height: 17px; color: var(--green); }
+
+.auth-form-col {
+  display: flex; flex-direction: column; justify-content: center;
+  padding: clamp(28px, 5vw, 72px);
+  background: var(--offwhite);
+}
+.auth-card { width: 100%; max-width: 460px; margin: 0 auto; }
+.auth-card h1 { font-size: clamp(28px, 3vw, 36px); margin-bottom: 8px; color: var(--forest); }
+.auth-card .a-sub { color: var(--muted); font-size: 15px; margin-bottom: 30px; }
+.auth-tabs {
+  display: flex; background: #EAF0E7; border-radius: 999px; padding: 5px;
+  margin-bottom: 28px;
+}
+.auth-tabs button {
+  flex: 1; border: none; background: transparent; border-radius: 999px;
+  padding: 11px 0; font-size: 14.5px; font-weight: 700; color: var(--muted);
+  transition: all 0.25s ease;
+}
+.auth-tabs button.active { background: #fff; color: var(--emerald); box-shadow: var(--shadow-sm); }
+.auth-form { display: flex; flex-direction: column; gap: 18px; }
+.auth-form .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.auth-form .btn { width: 100%; margin-top: 8px; padding: 15px; font-size: 15.5px; }
+.auth-alt { text-align: center; font-size: 14px; color: var(--muted); margin-top: 22px; }
+.auth-alt button { background: none; border: none; color: var(--emerald); font-weight: 800; font-size: 14px; }
+.auth-alt button:hover { text-decoration: underline; }
+.auth-note { margin-top: 26px; }
+.demo-cred {
+  margin-top: 18px; padding: 14px 16px; border-radius: var(--radius);
+  background: var(--sage); border: 1px dashed rgba(101, 168, 120, 0.6);
+  font-size: 13px; color: var(--emerald); line-height: 1.55;
+}
+.demo-cred strong { font-weight: 800; }
+.demo-cred button {
+  background: none; border: none; color: var(--emerald); font-weight: 800;
+  font-size: 13px; text-decoration: underline; padding: 0; margin-left: 4px;
+}
+
+@media (max-width: 900px) {
+  .auth-layout { grid-template-columns: 1fr; }
+  .auth-visual { display: none; }
+  .auth-form .form-row { grid-template-columns: 1fr; }
+}
